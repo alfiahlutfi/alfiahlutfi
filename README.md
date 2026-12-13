@@ -46,7 +46,7 @@ Hi! I'm **Alfiah Lutfi Sabilah**. Welcome to my little corner beyond the Walls.
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alfiahlutfi&bg_color=09090b&color=e4e4e7&line=dc2626&point=f59e0b&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://gitshine.com/graph?username=alfiahlutfi&bg_color=09090b&color=e4e4e7&line=dc2626&point=f59e0b&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 </p>
 
 ## 🧱 The Walls — Contribution Trail
