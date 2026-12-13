@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-\"\"\"Generate a decorative animated SVG scene (separate from the contribution snake).\"\"\"
+"""Generate a decorative animated SVG scene (separate from the contribution snake)."""
 from pathlib import Path
 import sys
 
